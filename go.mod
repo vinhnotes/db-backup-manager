@@ -5,14 +5,14 @@ go 1.26.0
 toolchain go1.26.11
 
 require (
-	filippo.io/age v1.3.2
-	github.com/go-sql-driver/mysql v1.10.2
+	filippo.io/age v1.4.0
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/lib/pq v1.12.3
 	github.com/microsoft/go-mssqldb v1.12.0
 	github.com/robfig/cron/v3 v3.0.1
 	go.mongodb.org/mongo-driver/v2 v2.10.1
-	golang.org/x/crypto v0.59.0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/crypto v0.60.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
