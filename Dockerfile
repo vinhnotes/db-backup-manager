@@ -38,7 +38,7 @@ RUN set -eu; \
 # BACKUP/RESTORE DATABASE through a shared directory. mariadb-connector-c
 # ships the auth plugins (caching_sha2_password…) MySQL 8+ servers require. The postgres user is moved
 # to UID/GID 999 (as in the official postgres image) so existing volumes stay writable.
-FROM alpine:3.24
+FROM alpine:3.25
 ARG PG_MAJOR
 RUN apk upgrade --no-cache && apk add --no-cache ca-certificates tzdata postgresql${PG_MAJOR}-client mariadb-client mariadb-connector-c mongodb-tools \
     && sed -i 's/^postgres:x:70:70:/postgres:x:999:999:/' /etc/passwd \
